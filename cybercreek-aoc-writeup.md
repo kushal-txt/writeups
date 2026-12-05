@@ -2,7 +2,7 @@
 
 **Room theme:** Cypher Creek Ransom Portal — a whack-a-mole style minigame guarding a "prize vault," chained into a full box compromise (web → foothold → lateral movement → root).
 
----
+
 
 ## Flags
 
@@ -14,7 +14,6 @@
 | 4 | The same recipe, every time | `THM{redacted}` |
 | 5 | Who really runs the relay | `THM{redacted}` |
 
----
 
 ## 1. Recon
 
